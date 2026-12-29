@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -l "$1" | awk '!/^total / {print $3}' | uniq -c | sort -nr | head -n 1
+ls -l "$1" | awk '!/^total / {print $3}' | uniq -c | sort -nr | head -1
