@@ -10,5 +10,5 @@ cat /var/www/html/secret_config.php
 EOF
 chown root:root "$WRAPPER"
 chmod 755 "$WRAPPER"
-echo "$1 ALL=(root) $WRAPPER \"\"" > "$SUDOERS"
+echo "$1 ALL=(root) NOPASSWD: "$WRAPPER" \"\"" > "$SUDOERS"
 chmod 440 "$SUDOERS"
