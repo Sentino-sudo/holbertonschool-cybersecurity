@@ -1,7 +1,7 @@
 #!/bin/bash
 LOGROTATE="/etc/logrotate.d/app"
 chgrp "$2" "$1"
-chmod g+s,o-rwx "$1"
+chmod 2750 "$1"
 cat << 'EOF' > "$LOGROTATE"
 /var/log/app*.log {
 	daily,
