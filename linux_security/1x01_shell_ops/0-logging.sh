@@ -1,2 +1,2 @@
 #!/bin/bash
-echo -e "Starting Task\nDoing Work" >&1 "\nError: Work Failed" >&2 &>"$1"
+exec &>"$1"; echo -e "Starting Task\nDoing Work"; echo "Error: Work Failed" >&2 
