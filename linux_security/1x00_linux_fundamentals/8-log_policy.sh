@@ -9,7 +9,7 @@ cat << 'EOF' > "$LOGROTATE"
 	missingok
 	notifempty
 	compress
-	create 0640 root www-data
+	create 0640 root $2
 }
 EOF
 chown root:$2 "$LOGROTATE"
