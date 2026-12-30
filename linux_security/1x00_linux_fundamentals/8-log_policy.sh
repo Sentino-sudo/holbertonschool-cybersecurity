@@ -12,5 +12,5 @@ cat << 'EOF' > "$LOGROTATE"
 	create 0640 root www-data
 }
 EOF
-chown root:root "$LOGROTATE"
+chown root:$2 "$LOGROTATE"
 chmod 640 "$LOGROTATE"
