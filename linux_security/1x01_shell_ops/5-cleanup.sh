@@ -1,9 +1,9 @@
 #!/bin/bash
-for username in $(cat "$1"); do
+while read -r username; do
 	if id "$username" &>/dev/null; then
 		usermod -L "$username"
-		echo "User "$username" locked"
+		echo "User $username locked"
 	else
-		echo "User "$username" not found"
+		echo "User $username not found"
 	fi
-done	
+done < "$1"
